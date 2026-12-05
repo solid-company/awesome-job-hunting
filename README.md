@@ -44,7 +44,6 @@ Boards and aggregators focused on tech industry roles, including remote-friendly
 | **[No Fluff Jobs](https://nofluffjobs.com/)** | IT job board with full job specs upfront. |
 | **[Just Join IT](https://justjoin.it/)** | Popular IT job board with map-based search. |
 | **[SwissDevJobs](https://swissdevjobs.ch/)** | Job board focused on developer and tech roles across Switzerland. |
-
 | **[Second Summit](https://secondsummit.ai/)** | Job board for experienced professionals, with daily matches scored against a resume and free in-browser tools. |
 ---
 
@@ -58,7 +57,6 @@ Tools to benchmark compensation and walk into negotiations with real data.
 | **[SOLID.Jobs Career Paths](https://solid.jobs/career-paths)** | Explore IT career paths with salary ranges and progression by role and seniority. *(Disclosure: Maintained by the creators of this list)* |
 | **[levels.fyi](https://www.levels.fyi/)** | Crowdsourced compensation data for tech roles across companies and levels. |
 | **[Glassdoor](https://www.glassdoor.com/)** | Company reviews, salary ranges, and interview insights. |
-
 | **[Second Summit December 2026 jobs data](https://secondsummit.ai/jobs-data/reports/december-2026/)** | Pay transparency in 434,321 postings: pay ranges on 75.2% of postings in law states vs 34% elsewhere. |
 ---
 
