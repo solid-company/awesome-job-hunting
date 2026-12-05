@@ -49,7 +49,6 @@ Boards and aggregators focused on tech industry roles, including remote-friendly
 
 ## 💰 Salary Research & Negotiation
 
-
 Tools to benchmark compensation and walk into negotiations with real data.
 
 | Tool | Description |
