@@ -45,9 +45,11 @@ Boards and aggregators focused on tech industry roles, including remote-friendly
 | **[Just Join IT](https://justjoin.it/)** | Popular IT job board with map-based search. |
 | **[SwissDevJobs](https://swissdevjobs.ch/)** | Job board focused on developer and tech roles across Switzerland. |
 
+| **[Second Summit](https://secondsummit.ai/)** | Job board for experienced professionals, with daily matches scored against a resume and free in-browser tools. |
 ---
 
 ## 💰 Salary Research & Negotiation
+
 
 Tools to benchmark compensation and walk into negotiations with real data.
 
@@ -57,6 +59,7 @@ Tools to benchmark compensation and walk into negotiations with real data.
 | **[levels.fyi](https://www.levels.fyi/)** | Crowdsourced compensation data for tech roles across companies and levels. |
 | **[Glassdoor](https://www.glassdoor.com/)** | Company reviews, salary ranges, and interview insights. |
 
+| **[Second Summit December 2026 jobs data](https://secondsummit.ai/jobs-data/reports/december-2026/)** | Pay transparency in 434,321 postings: pay ranges on 75.2% of postings in law states vs 34% elsewhere. |
 ---
 
 ## 📌 Application Tracking
