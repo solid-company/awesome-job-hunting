@@ -65,6 +65,7 @@ Keep your job search organized and your pipeline under control.
 
 | Tool | Description |
 | --- | --- |
+| **[Hireex](https://hireex.ai/)** | Self-hosted application tracker with notes and optional local job matching. |
 | **[Huntr](https://huntr.co/)** | Job application tracker and pipeline CRM. |
 | **[Teal](https://www.tealhq.com/)** | Job tracker combined with a resume builder. |
 
