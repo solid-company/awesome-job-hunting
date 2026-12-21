@@ -16,6 +16,7 @@ Tools to help you create professional, ATS-friendly resumes without wrestling wi
 | **[JSON Resume](https://jsonresume.org/)** | The open-source initiative to create a JSON-based standard for resumes. |
 | **[Open-Resume](https://www.open-resume.com/)** | A powerful open-source resume builder and ATS parser. |
 | **[Awesome Resume](https://resume.github.io/)** | Generates a resume automatically based on your GitHub activity. |
+| **[Resume Builder (Android)](https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder)** | A no-signup Android resume maker: ATS-friendly templates, works offline, exports a clean PDF. |
 | **[GitHub Pages](https://pages.github.com/)** | Free static hosting for developer portfolios and personal sites. |
 
 ---
